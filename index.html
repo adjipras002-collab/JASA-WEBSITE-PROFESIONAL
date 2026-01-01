@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jasa Pembuatan Website - Khaje Studio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        /* --- RESET & BASIC --- */
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Poppins', sans-serif; }
+
+        body {
+            background: linear-gradient(135deg, #e0f7fa 0%, #e1efff 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            color: #444;
+        }
+
+        /* --- GLASSMORPHISM CONTAINER --- */
+        .glass-container {
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+            width: 100%;
+            max-width: 1100px;
+            padding: 50px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Hiasan background bulat blur */
+        .circle-deco {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(60px);
+            z-index: -1;
+        }
+        .circle-1 { width: 300px; height: 300px; background: rgba(74, 86, 226, 0.15); top: -50px; right: -50px; }
+        .circle-2 { width: 250px; height: 250px; background: rgba(240, 90, 40, 0.1); bottom: -50px; left: -50px; }
+
+        /* --- LOGO --- */
+        .header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 40px; }
+        .logo { font-weight: 800; font-size: 1.5rem; color: #2c3e50; display: flex; align-items: center; gap: 8px; }
+        .logo i { color: #f05a28; }
+
+        /* --- LAYOUT GRID --- */
+        .content-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 40px; align-items: center; }
+
+        /* --- TYPOGRAPHY --- */
+        h1 {
+            font-size: 2.8rem;
+            line-height: 1.2;
+            color: #2c3e50;
+            margin-bottom: 15px;
+            font-weight: 800;
+        }
+        h1 span { color: #4a56e2; } 
+        
+        p.desc { font-size: 1rem; color: #666; line-height: 1.7; margin-bottom: 30px; max-width: 90%; }
+
+        /* --- BUTTON STYLE RUMAHWEB --- */
+        .btn-rumahweb {
+            background: linear-gradient(to bottom, #ff7e5f, #f05a28); /* Gradasi Oranye */
+            color: white;
+            padding: 15px 35px;
+            border-radius: 5px;
+            font-weight: 700;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 4px 6px rgba(240, 90, 40, 0.3);
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            font-size: 1rem;
+            letter-spacing: 0.5px;
+            border: none;
+            cursor: pointer;
+        }
+
+        .btn-rumahweb:hover {
+            background: linear-gradient(to bottom, #ff8c70, #ff6b4a);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(240, 90, 40, 0.5);
+        }
+
+        /* --- IMAGE ANIMATION --- */
+        .hero-img { width: 100%; animation: float 6s ease-in-out infinite; }
+        @keyframes float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-15px); } }
+
+        /* --- CONTACT BAR --- */
+        .contact-bar {
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(0,0,0,0.05);
+            display: flex;
+            gap: 20px;
+            font-size: 0.9rem;
+            color: #555;
+        }
+        .contact-bar i { color: #4a56e2; margin-right: 5px; }
+
+        /* --- RESPONSIVE --- */
+        @media (max-width: 768px) {
+            .content-grid { grid-template-columns: 1fr; text-align: center; }
+            .hero-img { max-width: 80%; margin: 0 auto; display: block; }
+            .contact-bar { justify-content: center; flex-wrap: wrap; }
+            h1 { font-size: 2rem; }
+            p.desc { margin: 0 auto 30px auto; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="glass-container">
+        <div class="circle-deco circle-1"></div>
+        <div class="circle-deco circle-2"></div>
+
+        <div class="header">
+            <div class="logo"><i class="fas fa-cube"></i> KHAJE STUDIO</div>
+            <div style="font-size: 0.9rem; color: #666; font-weight: 500;">
+                Home &nbsp; / &nbsp; Layanan &nbsp; / &nbsp; Kontak
+            </div>
+        </div>
+
+        <div class="content-grid">
+            <div>
+                <h1>Website Profesional,<br><span>Siap Dalam 2 Minggu.</span></h1>
+                <p class="desc">
+                    Layanan pembuatan website berkualitas untuk bisnis, sekolah, maupun pribadi. 
+                    Desain modern, SEO Friendly, dan dibangun dengan teliti untuk hasil maksimal.
+                </p>
+
+                <div>
+                    <a href="https://wa.me/6282113154452?text=Halo%20Khaje%20Studio,%20saya%20tertarik%20untuk%20membuat%20website" class="btn-rumahweb" target="_blank">
+                        BUAT WEBSITE SEKARANG <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="contact-bar">
+                    <span><i class="fas fa-phone-alt"></i> 0821-1315-4452</span>
+                    <span><i class="fas fa-envelope"></i> adjipras002@gmail.com</span>
+                </div>
+            </div>
+
+            <div>
+                <img src="https://cdni.iconscout.com/illustration/premium/thumb/web-development-2974925-2477356.png" alt="Ilustrasi Website" class="hero-img">
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
