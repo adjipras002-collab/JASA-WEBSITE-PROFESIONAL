@@ -1,0 +1,135 @@
+/* --- FILE: assets/css/responsive.css --- */
+
+/* Breakpoint untuk Tablet & HP (Layar < 768px) */
+@media (max-width: 768px) {
+    
+    /* 1. NAVIGASI / MENU */
+    nav {
+        padding: 1.2rem 5%; /* Padding navbar sedikit mengecil */
+    }
+
+    /* Tampilkan tombol Hamburger (Garis Tiga) */
+    .menu-toggle {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 30px;
+        height: 21px;
+        cursor: pointer;
+        z-index: 9999; /* Pastikan selalu di paling atas */
+    }
+
+    .menu-toggle span {
+        display: block;
+        height: 3px;
+        width: 100%;
+        background-color: white;
+        border-radius: 3px;
+        transition: 0.3s;
+    }
+
+    /* Area Menu (Link) saat di Mobile */
+    .nav-links {
+        position: fixed; /* Mengambang */
+        top: 0;
+        right: -100%; /* Sembunyi di kanan layar */
+        width: 75%;   /* Lebar menu 75% dari layar HP */
+        height: 100vh; /* Tinggi full layar */
+        background-color: rgba(15, 23, 42, 0.98); /* Warna Dark Blue solid */
+        backdrop-filter: blur(10px); /* Efek blur di belakang menu */
+        display: flex;
+        flex-direction: column; /* Susun link ke bawah */
+        align-items: center;
+        justify-content: center;
+        gap: 2.5rem; /* Jarak antar link */
+        transition: 0.4s cubic-bezier(0.4, 0, 0.2, 1); /* Animasi geser halus */
+        box-shadow: -5px 0 15px rgba(0,0,0,0.5); /* Bayangan di kiri menu */
+    }
+
+    /* Class ini dipanggil lewat JS saat tombol diklik */
+    .nav-links.active {
+        right: 0; /* Menu muncul masuk ke layar */
+    }
+
+    .nav-links a {
+        font-size: 1.2rem; /* Ukuran font menu lebih besar di HP */
+    }
+
+    /* Di dalam assets/css/responsive.css */
+    
+    /* Tombol Konsultasi di dalam menu HP */
+    .btn-cta {
+        width: 80%;       /* Lebar 80% dari layar */
+        text-align: center;
+        padding: 0.8rem;
+        
+        /* TAMBAHKAN BARIS INI AGAR TENGAH: */
+        display: block;   /* Pastikan dia dianggap kotak blok */
+        margin: 10px auto; /* Atas-bawah 10px, Kiri-Kanan AUTO (Tengah) */
+    }
+
+    /* 2. HERO SECTION (BAGIAN ATAS) */
+    .hero {
+        padding-top: 100px; /* Jarak dari atas agar tidak ketutup navbar */
+        height: auto;       /* Tinggi menyesuaikan isi, bukan fix 100vh */
+        min-height: 100vh;  /* Minimal setinggi layar */
+        padding-bottom: 5rem;
+    }
+
+    .hero h1 {
+        font-size: 2.2rem; /* Judul mengecil agar muat */
+        line-height: 1.3;
+    }
+
+    .hero p {
+        font-size: 1rem;
+        padding: 0 1rem; /* Memberi jarak kiri-kanan teks paragraf */
+    }
+
+    /* 3. SECTION UMUM */
+    .section {
+        padding: 3rem 5%; /* Padding section dikurangi */
+    }
+
+    .section-title {
+        font-size: 1.8rem;
+        margin-bottom: 2rem;
+    }
+
+    /* 4. LAYANAN & PORTFOLIO */
+    /* Grid otomatis sudah diatur di style.css, 
+       tapi kita pastikan kartu tidak terlalu gepeng */
+    
+    .card {
+        padding: 1.5rem; /* Padding dalam kartu sedikit dikurangi */
+    }
+    
+    .card h3 {
+        font-size: 1.3rem;
+    }
+
+    .portfolio-item {
+        height: 220px; /* Tinggi gambar portofolio di HP */
+    }
+    
+    /* Tombol Filter Portfolio agar bisa digeser jika kepanjangan */
+    .portfolio-filter {
+        gap: 0.5rem;
+    }
+    
+    .filter-btn {
+        padding: 0.4rem 1rem;
+        font-size: 0.9rem;
+    }
+}
+
+/* Breakpoint untuk HP Sangat Kecil (Layar < 400px) */
+@media (max-width: 400px) {
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+    
+    .logo {
+        font-size: 1.2rem;
+    }
+}
